@@ -1,2 +1,2 @@
 # Flipero
-[[Design de l'application]]
+[[Design]]
