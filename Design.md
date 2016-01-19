@@ -9,6 +9,10 @@ La page d'accueil affichera les articles du jour avec leur prix en crédit actue
 Voici une simple page permettant à l'administrateur d'ajouter un article.
 ![Flipero admin](http://image.noelshack.com/fichiers/2016/03/1453107967-admin-page.png)
 
+> Pas important, donc pas nécessaire.
+>
+> _Yoan_
+
 ### Page d'un article
 La page d'article contient toutes les informations concernant l'article et permet également de miser des crédits.
 ![Flipero article](http://image.noelshack.com/fichiers/2016/03/1453107967-page-article.png)
@@ -22,3 +26,8 @@ Lorsque l'enchère se termine et si l'utilisateur est sur la page de l'article, 
 Si l'utilisateur perd l'enchère, on va lui afficher un message aussi pour le motiver à retenter sa chance !
 ![Flipero article fail](http://image.noelshack.com/fichiers/2016/03/1453107967-article-fail.png)
 
+> La partie vente ne vend pas tellement de rêve telle que vous la présentez ici. Pensez à l'action suivante des acheteurs dans chaque cas de figure. Qu'est-ce qui va faire monter l'adrénaline dans leur cerveau.
+>
+> Vous pourrez vous simplifier la vie et celle de vos utilisateurs en évitant d'utiliser les fenêtres modales.
+>
+> _Yoan_
