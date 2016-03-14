@@ -12,3 +12,10 @@ Etape 1 : Installation
 * docker.exe exec -it flipero_web_1 /bin/bash
 * su ruby
 * cd /usr/src/app
+
+Etape 2 : Ouvrir le site en local
+* bundle install
+* rake db:create
+* rake db:migrate
+* rails server --bind 0.0.0.0
+* dans le navigateur : 192.168.99.100:3000 (adresse obtenu avec "docker-machine.exe ip default" dans l'étape 1)
