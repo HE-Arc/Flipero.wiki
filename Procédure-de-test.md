@@ -1,6 +1,7 @@
-Pré-requis : Docker (https://www.docker.com/what-docker)
-•    Windows, OSX: https://kitematic.com/ 
-•    GNU/Linux: Docker et Docker compose (documentation officielle:
+Pré-requis : 
+* Docker (https://www.docker.com/what-docker)
+* Windows, OSX: https://kitematic.com/ 
+* GNU/Linux: Docker et Docker compose (documentation officielle:
 http://docs.docker.com/engine/installation/ubuntulinux/, http://docs.docker.com/compose/install/) 
 
 Etape 1 : Installation
